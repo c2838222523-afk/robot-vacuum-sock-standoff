@@ -159,9 +159,9 @@ def draw():
     d.ellipse([s(vx - 136), s(vy - 84), s(vx - 112), s(vy - 62)], fill=(255, 150, 60))
     # side brush: bristles fanned like a gunslinger's fingers over the holster
     bx, by = vx + 160, vy + 34
-    for i, ang in enumerate(range(-38, 46, 12)):
+    for i, ang in enumerate(range(-52, 34, 12)):
         a = math.radians(ang)
-        ex, ey = bx + 78 * math.cos(a), by + 52 * math.sin(a) + 16
+        ex, ey = bx + 60 * math.cos(a), by + 44 * math.sin(a) + 10
         d.line([(s(bx), s(by)), (s(ex), s(ey))], fill=(240, 226, 196), width=s(7))
         d.ellipse([s(ex - 6), s(ey - 6), s(ex + 6), s(ey + 6)], fill=(250, 240, 214))
     d.ellipse([s(bx - 17), s(by - 15), s(bx + 17), s(by + 15)], fill=(58, 64, 82))
