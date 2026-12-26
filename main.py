@@ -90,7 +90,7 @@ def draw():
         x = 96 + i * 62
         d.polygon([(s(x), s(730)), (s(x + 30), s(730)), (s(x + 12), s(940)),
                    (s(x - 18), s(940))], fill=(242, 172, 124, 150))
-    d.line([(s(478), s(736)), (s(462), s(938))], fill=(250, 196, 146), width=s(7))
+    d.line([(s(478), s(736)), (s(474), s(800))], fill=(250, 196, 146), width=s(7))
     # the sock's uncleaned territory: grey dust, crumbs, dust bunnies
     for _ in range(240):
         x, y = rng.uniform(640, 950), rng.uniform(724, 952)
